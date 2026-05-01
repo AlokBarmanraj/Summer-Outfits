@@ -1,0 +1,92 @@
+{
+    "summer":[
+  {
+    "id": 1,
+    "name": "Floral Summer Dress",
+    "brand": "SunStyle",
+    "price": 25,
+    "rating": 4.6,
+    "stock": 15,
+    "description": "Lightweight floral dress perfect for hot summer days.",
+    "image": "https://i.pinimg.com/564x/d1/2f/13/d12f13939582e8ba460d763238951d97.jpg",
+    "category": "Summer Outfits"
+  },
+  {
+    "id": 2,
+    "name": "Cotton Casual T-Shirt",
+    "brand": "UrbanWear",
+    "price": 12,
+    "rating": 4.4,
+    "stock": 30,
+    "description": "Soft cotton t-shirt for everyday summer comfort.",
+    "image": "https://asda.scene7.com/is/image/Asda/week-27-kids-summer-clothes-jump-into-style-_image4?scl=1&qlt=85&jpegSize=100",
+    "category": "Summer Outfits"
+  },
+  {
+    "id": 3,
+    "name": "Denim Shorts",
+    "brand": "BlueWave",
+    "price": 18,
+    "rating": 4.5,
+    "stock": 20,
+    "description": "Trendy denim shorts ideal for summer outings.",
+    "image": "https://img.kwcdn.com/product/fancy/32e43645-4d10-4793-b94d-e232bf8dca9c.jpg?imageView2/2/w/500/q/60/format/webp",
+    "category": "Summer Outfits"
+  },
+  {
+    "id": 4,
+    "name": "Sleeveless Tank Top",
+    "brand": "CoolFit",
+    "price": 10,
+    "rating": 4.3,
+    "stock": 25,
+    "description": "Breathable tank top for a relaxed summer vibe.",
+    "image": "https://ke.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/68/4003613/1.jpg?9415",
+    "category": "Summer Outfits"
+  },
+  {
+    "id": 5,
+    "name": "Linen Shirt",
+    "brand": "AirWear",
+    "price": 20,
+    "rating": 4.7,
+    "stock": 18,
+    "description": "Stylish linen shirt to keep you cool in summer heat.",
+    "image": "https://www.trespass.com/advice/wp-content/uploads/2021/05/lidia-facldrtr0001-nse-a_1-300x300.webp",
+    "category": "Summer Outfits"
+  },
+  {
+    "id": 6,
+    "name": "Beach Maxi Dress",
+    "brand": "OceanStyle",
+    "price": 30,
+    "rating": 4.8,
+    "stock": 12,
+    "description": "Elegant maxi dress perfect for beach days.",
+    "image": "https://i.pinimg.com/236x/bd/bc/1e/bdbc1e3e347b9d0daa9ad0a2c3960f24.jpg",
+    "category": "Summer Outfits"
+  },
+  {
+    "id": 7,
+    "name": "Lightweight Joggers",
+    "brand": "FlexWear",
+    "price": 22,
+    "rating": 4.5,
+    "stock": 22,
+    "description": "Comfortable joggers suitable for summer evenings.",
+    "image": "https://www.shutterstock.com/image-photo/womens-clothing-without-models-long-260nw-2739700005.jpg",
+    "category": "Summer Outfits"
+  },
+  {
+    "id": 8,
+    "name": "Crop Top Set",
+    "brand": "TrendyFit",
+    "price": 28,
+    "rating": 4.6,
+    "stock": 16,
+    "description": "Stylish crop top set for a trendy summer look.",
+    "image": "https://images.only.com/15270519/5103249/001/only-onlchiantis-slongdresswvnnoos-white.jpg?v=6840f8cfe187b23555f34ada85395694&format=auto&width=430&quality=80&key=productTile-DESKTOP&bg-color=%23f5f5f5",
+    "category": "Summer Outfits"
+  }
+]
+}
